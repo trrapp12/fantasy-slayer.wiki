@@ -1,4 +1,4 @@
-# FANTASY SLAYER
+# FANTASY SLAYER INTRODUCTION
 
 > “One day, you will be old enough to start reading fairytales again.”
 >

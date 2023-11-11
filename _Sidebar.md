@@ -1,4 +1,4 @@
-## [Introduction](https://github.com/trrapp12/fantasy-slayer/wiki)
+## [Fantasy Slayer Introduction](https://github.com/trrapp12/fantasy-slayer/wiki)
 
 ## Game Play
 

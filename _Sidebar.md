@@ -2,7 +2,7 @@
 
 ## Game Play
 
-## Code Documentation
+## [Character Class Documentation](https://github.com/trrapp12/fantasy-slayer/wiki/Character-Class-Documentation)
 
 * [Index.js](https://github.com/trrapp12/fantasy-slayer/wiki/index.js)
 

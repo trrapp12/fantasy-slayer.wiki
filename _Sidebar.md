@@ -8,7 +8,7 @@
 
 * [Character Class Documentation](https://github.com/trrapp12/fantasy-slayer/wiki/Character-Class-Documentation)
 
-* spell class / methods
+* [Spells Class Documentation](https://github.com/trrapp12/fantasy-slayer/wiki/Spells-Class-Documentation)
 
 * health charts
 

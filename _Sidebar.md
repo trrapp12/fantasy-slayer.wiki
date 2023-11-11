@@ -1,3 +1,5 @@
+## [Introduction](https://github.com/trrapp12/fantasy-slayer/wiki)
+
 ## Game Play
 
 ## Code Documentation

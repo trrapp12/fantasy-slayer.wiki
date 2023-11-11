@@ -2,7 +2,7 @@
 
 ## Game Play
 
-## 
+## Documentation
 
 * [Index.js](https://github.com/trrapp12/fantasy-slayer/wiki/index.js)
 

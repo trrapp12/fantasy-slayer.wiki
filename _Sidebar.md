@@ -2,7 +2,7 @@
 
 ## Code Documentation
 
-* index.js
+* [Index.js](https://github.com/trrapp12/fantasy-slayer/wiki/index.js)
 
 * character class / methods
 

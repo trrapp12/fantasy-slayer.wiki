@@ -58,22 +58,22 @@ Initializes a new instance of the Character class.<br/>
 **Side Effects:** Resets internal state.<br/>
 <br/>
 
-takeDamage(attackScoreArray, defendDiceScore)<br/>
+`takeDamage(attackScoreArray, defendDiceScore)`<br/>
 <br/>
-Purpose: Calculates and applies damage based on attack and defense.<br/>
-Input:
-attackScoreArray (Array) - Dice scores for the attack.<br/>
-defendDiceScore (Array) - Dice scores for the defense.<br/>
-Output: String representation of damage calculation.<br/>
-Side Effects: Updates health, death status, and turn count.<br/>
+**Purpose:** Calculates and applies damage based on attack and defense.<br/>
+**Input:**
+* `attackScoreArray (Array)` - Dice scores for the attack.<br/>
+* `defendDiceScore (Array)` - Dice scores for the defense.<br/>
+**Output:** String representation of damage calculation.<br/>
+**Side Effects:** Updates health, death status, and turn count.<br/>
 <br/>
 
-renderCharacter()<br/>
+`renderCharacter()`<br/>
 
-Purpose: Renders character-related information and stats.<br/>
-Input: None.<br/>
-Output: HTML content.<br/>
-Side Effects: Displays character data and state.<br/>
+**Purpose:** Renders character-related information and stats.<br/>
+**Input:** None.<br/>
+**Output:** HTML content.<br/>
+**Side Effects:** Displays character data and state.<br/>
 <br/>
 
 #### Example Usage

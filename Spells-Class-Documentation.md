@@ -62,11 +62,11 @@ Removes the appended cards from the DOM.<br/>
 Handles the logic when a card is chosen by the player.<br/>
 
 Parameters:<br/>
-* hero: The player's character.<br/>
-* arr: The array of cards.<br/>
-* villain: The opponent character.<br/>
-* render: A function to render the game state.<br/>
-* handleSpellDeath: A function to handle character death due to a spell.<br/>
+* `hero`: The player's character.<br/>
+* `arr`: The array of cards.<br/>
+* `villain`: The opponent character.<br/>
+* `render`: A function to render the game state.<br/>
+* `handleSpellDeath`: A function to handle character death due to a spell.<br/>
 <br/>
 
 `setCardChoiceHandler(handler, callback)` <br/>

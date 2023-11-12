@@ -33,43 +33,49 @@ Shuffles an array (typically of cards) and returns the shuffled array.<br/>
   * arr: An array to be shuffled.<br/>
 <br/>
 
-`pickThreeCards(arr)`<br/>
+`pickThreeCards(arr)` <br/>
 Picks and removes the first three elements from an array.<br/>
 
 Parameters:<br/>
  * arr: An array from which the first three elements are picked and removed.<br/>
 <br/>
 
-`renderCards(arr)`<br/>
+`renderCards(arr)` <br/>
 Converts an array of card objects into HTML elements for rendering.<br/>
 
 Parameters:<br/>
 * arr: An array of card objects.<br/>
 <br/>
+
 `appendCards(cards)`
 Appends rendered cards as HTML to a parent div in the DOM.
 
 Parameters:<br/>
 * cards: String of HTML representing cards.<br/>
 <br/>
+
 `removeAppendedCards()`<br/>
 Removes the appended cards from the DOM.<br/>
 
-`handleCardChoice(hero, arr, villain, render, handleSpellDeath)`<br/>
+`handleCardChoice(hero, arr, villain, render, handleSpellDeath)` <br/>
 Handles the logic when a card is chosen by the player.<br/>
 
 Parameters:<br/>
 * hero: The player's character.<br/>
 * arr: The array of cards.<br/>
 * villain: The opponent character.<br/>
-render: A function to render the game state.<br/>
-handleSpellDeath: A function to handle character death due to a spell.<br/>
-setCardChoiceHandler(handler, callback)<br/>
+* render: A function to render the game state.<br/>
+* handleSpellDeath: A function to handle character death due to a spell.<br/>
+<br/>
+
+`setCardChoiceHandler(handler, callback)` <br/>
 Sets up event listeners for card choices.<br/>
 
 Parameters:<br/>
-handler: Function to handle card choice events.<br/>
-callback: Callback function to execute after a card choice.<br/>
+* handler: Function to handle card choice events.<br/>
+* callback: Callback function to execute after a card choice.<br/>
+<br/>
+
 Importing Audio<br/>
 The class imports audio-related functions and variables:<br/>
 

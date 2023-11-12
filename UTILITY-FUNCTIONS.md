@@ -1,4 +1,6 @@
-Dice Roll and Score Calculation Functions
+# UTILITY FUNCTIONS <br/>
+
+
 This document provides documentation for a collection of JavaScript functions designed for dice rolling activities and score calculations.
 
 

@@ -44,7 +44,7 @@ Rendering the Chart: Call renderHealthChart with the current and total health va
 Updating the Chart: Use updateHealthChart to modify the health bar based on changes in health values.
 <br/>
 
-##Notes
+## Notes
 
 * The script includes commented-out code for future enhancements, such as dynamic sizing and aspect ratio calculations, which may be useful for mobile responsive design.<br/>
 * Circumference calculation is critical for ensuring the health bar forms a complete circle.<br/>

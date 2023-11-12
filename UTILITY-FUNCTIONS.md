@@ -102,6 +102,12 @@ The functions are exported for use in other modules:<br/>
 ```
 javascript
 
-export { calculateEnhancedScore, getDiceRollArray, hasDuplicates, renderDicePlaceHolderArray, renderDefenseDicePlaceHolderArray };
+export { 
+    calculateEnhancedScore, 
+    getDiceRollArray, 
+    hasDuplicates, 
+    renderDicePlaceHolderArray, 
+    renderDefenseDicePlaceHolderArray 
+};
 
 ```

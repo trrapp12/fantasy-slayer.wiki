@@ -12,7 +12,7 @@
 
 * [Health Renderer](https://github.com/trrapp12/fantasy-slayer/wiki/Health-Chart-Renderer)
 
-* utility functions
+* [Utility Functions](https://github.com/trrapp12/fantasy-slayer/wiki/UTILITY-FUNCTIONS)
 
 * audio
 

@@ -11,50 +11,51 @@ The Character class in this JavaScript module is designed to represent character
 Initializes a new instance of the Character class.<br/>
 <br/>
 
-data: An object containing character properties.<br/>
-spells: An optional array of spells.<br/>
+`data`: An object containing character properties.<br/>
+`spells`: An optional array of spells.<br/>
 <br/>
 
 #### Methods<br/>
 <br/>
 
-getIndexesOfDiceScoreMatches(arr)<br/>
-Purpose: Retrieves indices of matching dice scores for visual highlight.<br/>
-Input: arr (Array) - Array of dice scores.<br/>
-Output: Array of indices.<br/>
-Side Effects: Returns a sorted array of indices.<br/>
+`getIndexesOfDiceScoreMatches(arr)`<br/>
+
+**Purpose:** Retrieves indices of matching dice scores for visual highlight.<br/>
+**Input:** arr (Array) - Array of dice scores.<br/>
+**Output:** Array of indices.<br/>
+**Side Effects:** Returns a sorted array of indices.<br/>
 <br/>
 
-setDefendDiceHTML()
+`setDefendDiceHTML()`<br/>
 
-Purpose: Generates and displays HTML for the character's defensive dice roll.<br/>
-Input: None.<br/>
-Output: HTML string.<br/>
-Side Effects: Updates defend dice visuals.<br/>
+**Purpose:** Generates and displays HTML for the character's defensive dice roll.<br/>
+**Input:** None.<br/>
+**Output:** HTML string.<br/>
+**Side Effects:** Updates defend dice visuals.<br/>
 <br/>
 
-getDiceHTML()<br/>
-<br/>
-Purpose: Handles the process of rolling offensive dice and updating the UI.<br/>
-Input: None.<br/>
-Output: Logic and HTML.<br/>
-Side Effects: Displays dice roll and relevant UI updates.<br/>
-<br/>
+`getDiceHTML()`<br/>
 
-renderMultiplesForFlyOutMessage(obj)<br/>
-
-Purpose: Creates a string representation of dice score matches.<br/>
-Input: obj (Object) - Object with dice score data.<br/>
-Output: String representation of matches.<br/>
-Side Effects: Generates a message string.<br/>
+**Purpose:** Handles the process of rolling offensive dice and updating the UI.<br/>
+**Input:** None.<br/>
+**Output:** Logic and HTML.<br/>
+**Side Effects:** Displays dice roll and relevant UI updates.<br/>
 <br/>
 
-resetMultiplesForFlyOutMessage()<br/>
+`renderMultiplesForFlyOutMessage(obj)`<br/>
 
-Purpose: Resets the message for flyout displays.<br/>
-Input: None.<br/>
-Output: None.<br/>
-Side Effects: Resets internal state.<br/>
+**Purpose:** Creates a string representation of dice score matches.<br/>
+**Input:** obj (Object) - Object with dice score data.<br/>
+**Output:** String representation of matches.<br/>
+**Side Effects:** Generates a message string.<br/>
+<br/>
+
+`resetMultiplesForFlyOutMessage()`<br/>
+
+**Purpose:** Resets the message for flyout displays.<br/>
+**Input:** None.<br/>
+**Output:** None.<br/>
+**Side Effects:** Resets internal state.<br/>
 <br/>
 
 takeDamage(attackScoreArray, defendDiceScore)<br/>

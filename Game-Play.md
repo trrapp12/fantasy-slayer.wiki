@@ -222,7 +222,8 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
   <summary> Fantasy Slayer: The Characters </summary>
   
   ##### The Heroes 
-  Left to right: Conscript, Mage, Naqualk, Ignisfatuus, SoulForge
+  
+* Left to right: Conscript, Mage, Naqualk, Ignisfatuus, SoulForge
 
   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282986-ef630165-856b-4f96-aa3f-7a291a4889f4.png" height="200px" width="auto" />
 
@@ -239,7 +240,7 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
 
 ##### The Villain
 
-Zedfire
+* The Zedfire
 
 <img align="left" src="https://user-images.githubusercontent.com/11747875/282282972-eab95242-1cc1-49ae-a331-9394ec02562a.png" height="200px" width="auto" />
 

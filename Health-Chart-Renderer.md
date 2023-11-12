@@ -4,37 +4,48 @@ This documentation provides an overview of the Health Chart Renderer JavaScript 
 Overview
 The Health Chart Renderer script dynamically generates a circular health bar based on current and total health values. It uses SVG to render the health bar and applies visual effects like color changes and a glow effect to indicate different health states.
 
-Functions
-glowEffectCodeBlock(health, originalHealth)
+---
+
+## Functions
+`glowEffectCodeBlock(health, originalHealth)`
 **Purpose:** Determines whether a glow effect should be applied based on the current health in comparison to the original health.
 **Parameters:**<br/>
 health: Current health value.
 originalHealth: The original or maximum health value.
-Returns: A string indicating the glow effect state (url(#glow) for on, an empty string for off).
-setColor(health, originalHealth)
+Returns: A string indicating the glow effect state (url(#glow) for on, an empty string for off).<br/>
+<br/>
+
+`setColor(health, originalHealth)`
 **Purpose:** Sets the color of the health bar based on the current health status.
 **Parameters:**<br/>
 health: Current health value.
 originalHealth: The original or maximum health value.
-Returns: A hexadecimal color code as a string.
-findRadius(circumference)
+Returns: A hexadecimal color code as a string.<br/>
+<br/>
+
+`findRadius(circumference)`
 **Purpose:** Calculates the radius of the circle based on its circumference.
 **Parameters:**<br/>
 circumference: The circumference of the circle.
-Returns: The radius of the circle.
-findCircumference(containerWidth)
+Returns: The radius of the circle.<br/>
+<br/>
+
+`findCircumference(containerWidth)`
 **Purpose:** Calculates the circumference of the circle based on the container width.
 **Parameters:**<br/>
 containerWidth: Width of the container holding the circle.
-Returns: The circumference of the circle.
-renderHealthChart(currentHealthForBar, totalHealth)
-**Purpose:** Renders the initial SVG health chart.
-**Parameters:**<br/>
-currentHealthForBar: Current health value.
-totalHealth: Total health value.
-Returns: SVG string representing the health bar.
-updateHealthChart(currentHealthForBar, totalHealth)
-* **Purpose:** Updates the SVG health chart based on new health values.
+Returns: The circumference of the circle.<br/>
+<br/>
+
+`renderHealthChart(currentHealthForBar, totalHealth)`
+**Purpose:** Renders the initial SVG health chart.<br/>
+* **Parameters:**<br/>
+  * currentHealthForBar: Current health value.<br/>
+  * totalHealth: Total health value.<br/>
+* Returns: SVG string representing the health bar.<br/>
+<br/>
+`updateHealthChart(currentHealthForBar, totalHealth)`
+* **Purpose:** Updates the SVG health chart based on new health values.<br/>
 * **Parameters:**<br/>
   * `currentHealthForBar`: Current health value.<br/>
   * `totalHealth`: Total health value.<br/>

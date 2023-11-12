@@ -171,7 +171,7 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
 - **ofslægenne (v.)**
   > strong verb, class VI; past participle of <ofslean, ofslōh, ofslōgon, ofslægen> slay, destroy -- slain #
   
-  An example illustrated by [The University of Texas at Austin: Linguistics Research Center](https://lrc.la.utexas.edu/eieol/engol/30) can be found in an Anglo-Saxon Chronicle entry from 755, where King Cynewulf of Wessex battles with Prince Cyneheard
+  An example illustrated by _[The University of Texas at Austin: Linguistics Research Center](https://lrc.la.utexas.edu/eieol/engol/30)_ can be found in an Anglo-Saxon Chronicle entry from 755, where King Cynewulf of Wessex battles with Prince Cyneheard
   
   > _ond hīe alle on þone cyning wǣrun feohtende oþ þæt hīe hine ofslægenne hæfdon._
   
@@ -190,7 +190,7 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
     ofslōh or ofslōg  
     hæfdon -- weak verb, class III; 3rd person plural preterite indicative of<habban, hæfde, hæfd> have, possess -- **had**  
 
-  See [Old English Online: Lesson 3, Jonathan Slocum](https://lrc.la.utexas.edu/eieol/engol/30), on [Linguistics Research Center: College of Liberal Arts](https://liberalarts.utexas.edu/lrc/)
+  See _[Old English Online: Lesson 3, Jonathan Slocum](https://lrc.la.utexas.edu/eieol/engol/30)_, on _[Linguistics Research Center: College of Liberal Arts](https://liberalarts.utexas.edu/lrc/)_
 
 - **Hatchala (התחלה) (verbal noun)**
   > התחלה  
@@ -210,10 +210,10 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
   
   See [Old English Core Vocabulary](https://www.st-andrews.ac.uk/~cr30/vocabulary/).
 
-- **The Spinner, the Giver, The Inflexible**
+- **The Spinner, the Giver, The Inflexible** <br/>
   A reference to the Greek Fates, the women spinners who decided the fate of men and Gods alike.
 
-- **The Furies, The Fates, The Death Dainones, Thanatos**
+- **The Furies, The Fates, The Death Dainones, Thanatos** <br/>
   All were Greek Gods of the underworld.
 
 </details>

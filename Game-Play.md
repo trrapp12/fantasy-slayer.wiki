@@ -235,6 +235,7 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282960-95a0ae70-3cb4-4438-8e66-a5418dc53dad.png" height="200px" width="auto" />
 
 <br/>
+<br/>
 
 ##### The Villain
 

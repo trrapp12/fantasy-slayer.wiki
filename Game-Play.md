@@ -107,38 +107,54 @@ The symphony of destiny plays on, as an eternal question beckons. Can the cacoph
 > --original quote by Socrates.
 
 **Naqualk**
-The word 'Naqualk' is a Micmac word for 'leave.'
+    The word 'Naqualk' is a Micmac word for 'leave.'
 
 **hæland (n.)**
 
-late Old English, "one who heals," especially "savior, Jesus," agent noun from heal (v.). As "a curative medicine" from late 14c. The usual Old English noun for Jesus as savior was hæland (Middle English healend), a noun use of a present participle, being a rough translation of the name (see Joshua) or of Latin salvator.
+    late Old English, "one who heals," especially "savior, Jesus," agent noun from heal (v.). As "a curative medicine" from late 14c. The 
+    usual Old English noun for Jesus as savior was hæland (Middle English healend), a noun use of a present participle, being a rough 
+    translation of the name (see Joshua) or of Latin salvator.
 
 _[Healer](https://www.etymonline.com/search?q=haeland), on [etymonline](https://www.etymonline.com/)_
 
 **ignis fatuus (n.)**
 
-"will o' the wisp, jack-o-lantern," 1560s, Medieval Latin, literally "foolish fire;" see igneous + fatuous. "It seems to have been formerly a common phenomenon; but is now exceedingly rare" [OED].
+    "will o' the wisp, jack-o-lantern," 1560s, Medieval Latin, literally "foolish fire;" see igneous + fatuous. "It seems to have been 
+    formerly a common phenomenon; but is now exceedingly rare" [OED].
 
 _[ignis fatuus](https://www.etymonline.com/search?q=ignis%20fatuus&ref=searchbar_searchhint), on [etymonline](https://www.etymonline.com/)_
 
 **Vliecke (n.)**
 
-"arrow-maker," early 14c. (as a surname attested from 1203), from Old French flechier "maker of arrows," from fleche "arrow," which is probably from Frankish, from Proto-Germanic *fleug-ika- (compare Old Low German fliuca, Middle Dutch vliecke), from PIE *pluk- "to fly," extended form of root *pleu- "to flow."
+    "arrow-maker," early 14c. (as a surname attested from 1203), from Old French flechier "maker of arrows," from fleche "arrow," which is 
+    probably from Frankish, from Proto-Germanic *fleug-ika- (compare Old Low German fliuca, Middle Dutch vliecke), from PIE *pluk- "to fly," 
+    extended form of root *pleu- "to flow."
 
 _[Vliecke](https://www.etymonline.com/search?q=Vliecke), on [etymonline](https://www.etymonline.com/)_
 
 **Dismorgrify**
 
-"To the commoner it is called 'soul-tearing' and 'soul-forging.' The first is the process that happened while yet alive. The dismorgrified must have committed an act so insidiously horrible the anatomy of their soul is literally ripped apart. The second part of the process is what most term as 'hell.' It is the absolutely solitary act of stitching together their own soul, one act of redemption at a time. No one knows if it can actually be done, but everyone has a tale of the screams of the Soul Forge stalking the late hours."
+    "To the commoner it is called 'soul-tearing' and 'soul-forging.' The first is the process that happened while yet alive. The 
+    dismorgrified must have committed an act so insidiously horrible the anatomy of their soul is literally ripped apart. The second part of 
+    the process is what most term as 'hell.' It is the absolutely solitary act of stitching together their own soul, one act of redemption 
+    at a time. No one knows if it can actually be done, but everyone has a tale of the screams of the Soul Forge stalking the late hours."
 
-As I was making this game I tried to create a few new vocabulary words as I have always loved words. Dismorgrify was one. In attempting to verify if I was the first to use it, I could not find the word in any dictionary. My search of the OED found 0 results, a search of ChatGPT found 0 results. However, an obscure article [Studies in Starrett](http://www.vincentstarrett.com/blog/2021/1/2/christopher-morley-goes-to-texas) quotes a Christopher Morley as using the term 'dismorgrified intuitions.' As there seems to be no official recognition of the word, I don't feel inclined to remove or change my use of it, however, I also unfortunately don't think I can now say that I invented it.
+    As I was making this game I tried to create a few new vocabulary words as I have always loved words. Dismorgrify was one. In attempting 
+    to verify if I was the first to use it, I could not find the word in any dictionary. My search of the OED found 0 results, a search of 
+    ChatGPT found 0 results. However, an obscure article [Studies in Starrett](http://www.vincentstarrett.com/blog/2021/1/2/christopher- 
+    morley-goes-to-texas) quotes a Christopher Morley as using the term 'dismorgrified intuitions.' As there seems to be no official 
+    recognition of the word, I don't feel inclined to remove or change my use of it, however, I also unfortunately don't think I can now say 
+    that I invented it.
 
 **Goyathlay ("One who yawns")**
 
-(born June 1829, No-Doyohn Canyon, Mex.—died Feb. 17, 1909, Fort Sill, Okla., U.S.), Bedonkohe Apache leader of the Chiricahua Apache, who led his people’s defense of their homeland against the military might of the United States. . . .[At one time] no fewer than 5,000 white soldiers and 500 Indian auxiliaries were employed at various times in the apprehension of [Goyathlay's] small band. Five months and 1,645 miles later, Geronimo was tracked to his camp in the Sonora mountains.
+    (born June 1829, No-Doyohn Canyon, Mex.—died Feb. 17, 1909, Fort Sill, Okla., U.S.), Bedonkohe Apache leader of the Chiricahua Apache, 
+    who led his people’s defense of their homeland against the military might of the United States. . . .[At one time] no fewer than 5,000 
+    white soldiers and 500 Indian auxiliaries were employed at various times in the apprehension of [Goyathlay's] small band. Five months 
+    and 1,645 miles later, Geronimo was tracked to his camp in the Sonora mountains.
 
-You can learn more about his amazing story, entitled with one of his name's you may be more familiar with 'Geronimo: His Own Story.'
-[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo), on [Britannica](https://www.britannica.com/
+    You can learn more about his amazing story, entitled with one of his name's you may be more familiar with 'Geronimo: His Own Story.'
+    _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[Britannica](https://www.britannica.com/)_
 </details>
 
 

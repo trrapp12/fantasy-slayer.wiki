@@ -83,8 +83,8 @@ The class imports audio-related functions and variables:<br/>
 
 * `spellAudio`: Audio played for spell actions.<br/>
 * `backGroundAudio`: Background audio.<br/>
-* `isPlaying: Checks if an audio is playing.<br/>
-* `playAudio: Function to play audio.<br/>
+* `isPlaying`: Checks if an audio is playing.<br/>
+* `playAudio`: Function to play audio.<br/>
 
 <br/>
 

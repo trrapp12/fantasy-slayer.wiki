@@ -1,11 +1,13 @@
 # Character Class Documentation <br/>
 <br/>
-Overview<br/>
+
+#### Overview<br/>
 The Character class in this JavaScript module is designed to represent characters in a gaming context, with features for dice-based gameplay and health management. This documentation provides an overview of the class methods and their functionalities.<br/>
 <br/>
 
-Class: Character<br/>
-Constructor: Character(data, spells = null)<br/>
+### Class: Character<br/>
+
+#### Constructor: Character(data, spells = null)<br/>
 Initializes a new instance of the Character class.<br/>
 <br/>
 
@@ -13,8 +15,9 @@ data: An object containing character properties.<br/>
 spells: An optional array of spells.<br/>
 <br/>
 
-Methods<br/>
+#### Methods<br/>
 <br/>
+
 getIndexesOfDiceScoreMatches(arr)<br/>
 Purpose: Retrieves indices of matching dice scores for visual highlight.<br/>
 Input: arr (Array) - Array of dice scores.<br/>
@@ -89,7 +92,7 @@ aragorn.getDiceHTML();
 
 ```
 
-Import Statements<br/>
+### Import Statements<br/>
 <br/>
 
 This class relies on various utility functions and components imported from other modules:<br/>

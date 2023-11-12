@@ -236,13 +236,13 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282960-95a0ae70-3cb4-4438-8e66-a5418dc53dad.png" height="200px" width="auto" />
 
 
-| CHARACTER | CLASS | NAME        | HEALTH | DICE | RACE  | SKILLS                                         | WEAKNESS               | WEAPON     | IMAGE |
-| :--       | :--:  | :--:        | :--:   | :--: | :--:  | :--:                                           | :--:                   | :--:       | :--:  |
-| Conscript | Hero  |Marcus anræd | 200    | :dice: :dice: :dice: | Human |hand-to-hand combat, survival, strategem, honor | hunger, non-magic race | Broad Sword |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282986-ef630165-856b-4f96-aa3f-7a291a4889f4.png" height="100px" width="auto" /> |
-| Mage | Hero  | Hatchala the ancient one | 300    | :dice: :dice: :dice: :dice: |  unknown | cooking, magic, strategem | remembrance | Magic |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="100px" width="auto" /> |
-| Naqualk | Hero  | Goyathlay of the seering plains | 275    | 3 | Desert Elf | stealth, infiltration, elemental, honor, femininity | intransigence,rigid-fidelity | Staff |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282938-f33027e1-2fab-4a48-8e79-d48fb5266cf7.png" height="100px" width="auto" /> |
-| Ignisfatuus | Hero  | Sidney son of Slugabed | 75    | 7 | "Fire-Fool" Elf | foolery, levitation, elemental | rules, strength, secrets, greed | boughs and sparrows |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282948-596f9359-7d64-4e2b-8201-24fa55cb8224.png" height="100px" width="auto" /> |
-| SoulForge | Hero  |Marcus anræd | 200    | 3 | Human |hand-to-hand combat, survival, strategem, honor | hunger, non-magic race | Broad Sword |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282960-95a0ae70-3cb4-4438-8e66-a5418dc53dad.png" height="100px" width="auto" /> |
+| CHARACTER | CLASS | NAME        | HEALTH | ATTACK DICE | DEFEND DICE | RACE  | SKILLS                                         | WEAKNESS               | WEAPON     | IMAGE |
+| :--       | :--:  | :--:        | :--:   | :--:        | :--:        | :--: | | :--:                                           | :--:                   | :--:       | :--:  |
+| Conscript | Hero  |Marcus anræd | 200    | 🎲 🎲 🎲  | Human |hand-to-hand combat, survival, strategem, honor | hunger, non-magic race | Broad Sword |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282986-ef630165-856b-4f96-aa3f-7a291a4889f4.png" height="100px" width="auto" /> |
+| Mage | Hero  | Hatchala the ancient one | 300    | 🎲 🎲 🎲 🎲  |  unknown | cooking, magic, strategem | remembrance | Magic |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="100px" width="auto" /> |
+| Naqualk | Hero  | Goyathlay of the seering plains | 275    | 🎲 🎲 🎲  | Desert Elf | stealth, infiltration, elemental, honor, femininity | intransigence,rigid-fidelity | Staff |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282938-f33027e1-2fab-4a48-8e79-d48fb5266cf7.png" height="100px" width="auto" /> |
+| Ignisfatuus | Hero  | Sidney son of Slugabed | 75    | 🎲 🎲 🎲 🎲 🎲 🎲 🎲  | "Fire-Fool" Elf | foolery, levitation, elemental | rules, strength, secrets, greed | boughs and sparrows |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282948-596f9359-7d64-4e2b-8201-24fa55cb8224.png" height="100px" width="auto" /> |
+| SoulForge | Hero  |Marcus anræd | 200    | 🎲 🎲 🎲  | Human |hand-to-hand combat, survival, strategem, honor | hunger, non-magic race | Broad Sword |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282960-95a0ae70-3cb4-4438-8e66-a5418dc53dad.png" height="100px" width="auto" /> |
 
 
 

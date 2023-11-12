@@ -230,7 +230,7 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
 
   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282938-f33027e1-2fab-4a48-8e79-d48fb5266cf7.png" height="250px" width="auto" />
 
-  <img align="left" src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="250px" width="auto" />
+  <img align="left" src="https://user-images.githubusercontent.com/11747875/282282948-596f9359-7d64-4e2b-8201-24fa55cb8224.png" height="250px" width="auto" />
 
   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282960-95a0ae70-3cb4-4438-8e66-a5418dc53dad.png" height="250px" width="auto" />
 

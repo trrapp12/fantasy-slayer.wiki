@@ -18,8 +18,8 @@ The Health Chart Renderer script dynamically generates a circular health bar bas
 `setColor(health, originalHealth)`<br/>
 * **Purpose:** Sets the color of the health bar based on the current health status.
 * **Parameters:**<br/>
-* `health`: Current health value.
-* `originalHealth`: The original or maximum health value.
+ * `health`: Current health value.
+ * `originalHealth`: The original or maximum health value.
 * **Returns:** A hexadecimal color code as a string.<br/>
 <br/>
 
@@ -33,7 +33,7 @@ The Health Chart Renderer script dynamically generates a circular health bar bas
 `findCircumference(containerWidth)`<br/>
 * **Purpose:** Calculates the circumference of the circle based on the container width.<br/>
 * **Parameters:**<br/>
-  * containerWidth: Width of the container holding the circle.<br/>
+  * `containerWidth`: Width of the container holding the circle.<br/>
 * **Returns:** The circumference of the circle.<br/>
 <br/>
 

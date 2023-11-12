@@ -7,7 +7,7 @@ The Character class in this JavaScript module is designed to represent character
 
 ---
 
-## Class: Character<br/>
+## Class: Character
 
 #### Constructor: Character(data, spells = null)<br/>
 Initializes a new instance of the Character class.<br/>

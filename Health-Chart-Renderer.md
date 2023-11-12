@@ -31,24 +31,25 @@ Returns: The radius of the circle.<br/>
 <br/>
 
 `findCircumference(containerWidth)`
-**Purpose:** Calculates the circumference of the circle based on the container width.
-**Parameters:**<br/>
-containerWidth: Width of the container holding the circle.
-Returns: The circumference of the circle.<br/>
+**Purpose:** Calculates the circumference of the circle based on the container width.<br/>
+* **Parameters:**<br/>
+  * containerWidth: Width of the container holding the circle.<br/>
+**Returns:** The circumference of the circle.<br/>
 <br/>
 
-`renderHealthChart(currentHealthForBar, totalHealth)`
+`renderHealthChart(currentHealthForBar, totalHealth)`<br/>
 **Purpose:** Renders the initial SVG health chart.<br/>
-* **Parameters:**<br/>
-  * currentHealthForBar: Current health value.<br/>
-  * totalHealth: Total health value.<br/>
-* Returns: SVG string representing the health bar.<br/>
-<br/>
-`updateHealthChart(currentHealthForBar, totalHealth)`
-* **Purpose:** Updates the SVG health chart based on new health values.<br/>
 * **Parameters:**<br/>
   * `currentHealthForBar`: Current health value.<br/>
   * `totalHealth`: Total health value.<br/>
+* Returns: SVG string representing the health bar.<br/>
+<br/>
+
+`updateHealthChart(currentHealthForBar, totalHealth)`
+* **Purpose:** Updates the SVG health chart based on new health values.<br/>
+* **Parameters:**<br/>
+  * `currentHealthForBar` : Current health value.<br/>
+  * `totalHealth` : Total health value.<br/>
 * Behavior: Updates the SVG element's attributes to reflect the new health values.<br/>
 
 ---

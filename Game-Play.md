@@ -66,8 +66,8 @@ So if your opponent's original attack was 100 points, you would only receive 10 
 
 ## Fantasy-Slayer...in depth
 
-#### The Backstory: 
-
+<details>
+  <summary>The Backstory:</summary>
 ##### In the Age Unremembered
 
 In an era preceding the dominion of mankind, a realm once thrived under the sovereign grace of Elves. But ere the age of Elves, yea 'een before elven tongue was heard beyond the border of the ancient lands, magic held sway. In the rise of the sun and the gathering of the clouds it could be seen. Even the lowliest of creatures bore magical fruit.
@@ -91,4 +91,8 @@ Can he, amidst the discord of wars between Elves and humans, rally a respite aga
 ##### A Symphony of Redemption
 
 The symphony of destiny plays on, as an eternal question beckons. Can the cacophony of strife be silenced, if only momentarily, to confront an evil that defies finite understanding? Or shall the world confront the revival of an ancient malevolence, a malevolence it labored millennia to consign to oblivion?
+</details>
+
+
+
 

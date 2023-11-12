@@ -20,7 +20,6 @@ Initializes a new instance of the Character class.<br/>
 ---
 
 ## Methods<br/>
-<br/>
 
 `getIndexesOfDiceScoreMatches(arr)`<br/>
 
@@ -100,7 +99,7 @@ aragorn.getDiceHTML();
 ---
 
 ## Import Statements<br/>
-<br/>
+
 
 This class relies on various utility functions and components imported from other modules:<br/>
 
@@ -127,6 +126,6 @@ import {
 ---
 
 ## Conclusion<br/>
-<br/>
+
 
 The Character class provides a comprehensive set of functionalities for representing and managing characters in dice-based games, with a focus on health and attack mechanics. This documentation aims to offer a clear understanding of its usage and capabilities.

@@ -1,8 +1,10 @@
-Code Documentation: Health Chart Renderer
-This documentation provides an overview of the Health Chart Renderer JavaScript code. The code is designed to create and update a circular health bar in an SVG format, primarily for use in gaming or similar applications where health or status indicators are needed.
+# Health Chart Renderer
+This documentation provides an overview of the Health Chart Renderer JavaScript code. The code is designed to create and update a circular health bar in an SVG format, primarily for use in gaming or similar applications where health or status indicators are needed.<br/>
 
-Overview
-The Health Chart Renderer script dynamically generates a circular health bar based on current and total health values. It uses SVG to render the health bar and applies visual effects like color changes and a glow effect to indicate different health states.
+---
+
+## Overview <br/>
+The Health Chart Renderer script dynamically generates a circular health bar based on current and total health values. It uses SVG to render the health bar and applies visual effects like color changes and a glow effect to indicate different health states.<br/>
 
 ---
 

@@ -3,7 +3,7 @@ This documentation provides an overview of the Health Chart Renderer JavaScript 
 
 ---
 
-## Overview <br/>
+## Overview 
 The Health Chart Renderer script dynamically generates a circular health bar based on current and total health values. It uses SVG to render the health bar and applies visual effects like color changes and a glow effect to indicate different health states.<br/>
 
 ---

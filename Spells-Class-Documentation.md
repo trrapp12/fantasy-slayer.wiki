@@ -77,11 +77,12 @@ Parameters:<br/>
 * callback: Callback function to execute after a card choice.<br/>
 <br/>
 
-Importing Audio<br/>
+### Importing Audio <br/>
 The class imports audio-related functions and variables:<br/>
 
-spellAudio: Audio played for spell actions.<br/>
-backGroundAudio: Background audio.<br/>
-isPlaying: Checks if an audio is playing.<br/>
-playAudio: Function to play audio.<br/>
+* `spellAudio`: Audio played for spell actions.<br/>
+* `backGroundAudio`: Background audio.<br/>
+* `isPlaying: Checks if an audio is playing.<br/>
+* `playAudio: Function to play audio.<br/>
+<br/>
 This documentation provides a general overview of the Spells class and its functionalities. For more detailed implementation, refer to the source code.<br/>

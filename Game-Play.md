@@ -257,7 +257,7 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
 
 | CHARACTER | CLASS | NAME | HEALTH | ATTACK DICE | DEFEND DICE | RACE  | SKILLS | WEAKNESS | WEAPON | IMAGE |
 | :--       | :--:  | :--: | :--:   | :--:        | :--:        |:--:   | :--:   | :--:     | :--:   | :--:  |
-| ZedFire   | Villain | 'Zedfire, Hælend of darkness' | 2111    | 🎲 🎲 🎲 🎲 🎲  | 🎲  | unknown |   | honor, magic, elemental | dark-magic, fire |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282972-eab95242-1cc1-49ae-a331-9394ec02562a.png" height="100px" width="auto" /> |
+| ZedFire   | Villain | 'Zedfire, Hælend of darkness' | 2111    | 🎲 🎲 🎲 🎲 🎲  | 🎲  | unknown | -- | honor, magic, elemental | dark-magic, fire |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282972-eab95242-1cc1-49ae-a331-9394ec02562a.png" height="100px" width="auto" /> |
 
   <br/>
 

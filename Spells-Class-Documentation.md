@@ -22,36 +22,36 @@ let spells = new Spells(character, opponent);
 Initializes a new instance of the Spells class.<br/>
 
 * Parameters:<br/>
-  * **character:** The character using the spells.<br/>
-  * **opponent:** The opponent character.<br/>
+  * `character`: The character using the spells.<br/>
+  * `opponent`: The opponent character.<br/>
 <br/>
 
 `shuffleArr(arr)`<br/>
 Shuffles an array (typically of cards) and returns the shuffled array.<br/>
 
 * Parameters:<br/>
-  * arr: An array to be shuffled.<br/>
+  * `arr`: An array to be shuffled.<br/>
 <br/>
 
 `pickThreeCards(arr)` <br/>
 Picks and removes the first three elements from an array.<br/>
 
 Parameters:<br/>
- * arr: An array from which the first three elements are picked and removed.<br/>
+ * `arr`: An array from which the first three elements are picked and removed.<br/>
 <br/>
 
 `renderCards(arr)` <br/>
 Converts an array of card objects into HTML elements for rendering.<br/>
 
 Parameters:<br/>
-* arr: An array of card objects.<br/>
+* `arr`: An array of card objects.<br/>
 <br/>
  
 `appendCards(cards)` <br/>
 Appends rendered cards as HTML to a parent div in the DOM.
 
 Parameters:<br/>
-* cards: String of HTML representing cards.<br/>
+* `cards`: String of HTML representing cards.<br/>
 <br/>
 
 `removeAppendedCards()` <br/>

@@ -223,12 +223,9 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
   
   ##### Conscript
 
-  <p> <img src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="300px" width="auto" /> </p>
+  <img align="left" src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="300px" width="auto" />
 
-
-  ##### Mage 
-
-  <p> <img src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="300px" width="auto" /> </p>
+  <img align="left" src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="300px" width="auto" />
 
 
 </details>

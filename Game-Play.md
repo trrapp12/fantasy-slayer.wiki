@@ -107,33 +107,46 @@ The symphony of destiny plays on, as an eternal question beckons. Can the cacoph
 > --original quote by Socrates.
 
 **Naqualk**
+
+<blockquote>
     The word 'Naqualk' is a Micmac word for 'leave.'
+</blockquote>
 
 **hæland (n.)**
+
+<blockquote>
 
     late Old English, "one who heals," especially "savior, Jesus," agent noun from heal (v.). As "a curative medicine" from late 14c. The 
     usual Old English noun for Jesus as savior was hæland (Middle English healend), a noun use of a present participle, being a rough 
     translation of the name (see Joshua) or of Latin salvator.
 
 _[Healer](https://www.etymonline.com/search?q=haeland), on [etymonline](https://www.etymonline.com/)_
+</blockquote>
 
 **ignis fatuus (n.)**
+
+<blockquote>
 
     "will o' the wisp, jack-o-lantern," 1560s, Medieval Latin, literally "foolish fire;" see igneous + fatuous. "It seems to have been 
     formerly a common phenomenon; but is now exceedingly rare" [OED].
 
 _[ignis fatuus](https://www.etymonline.com/search?q=ignis%20fatuus&ref=searchbar_searchhint), on [etymonline](https://www.etymonline.com/)_
+</blockquote>
 
 **Vliecke (n.)**
+
+<blockquote>
 
     "arrow-maker," early 14c. (as a surname attested from 1203), from Old French flechier "maker of arrows," from fleche "arrow," which is 
     probably from Frankish, from Proto-Germanic *fleug-ika- (compare Old Low German fliuca, Middle Dutch vliecke), from PIE *pluk- "to fly," 
     extended form of root *pleu- "to flow."
 
 _[Vliecke](https://www.etymonline.com/search?q=Vliecke), on [etymonline](https://www.etymonline.com/)_
+</blockquote>
 
 **Dismorgrify**
 
+<blockquote>
 "To the commoner it is called 'soul-tearing' and 'soul-forging.' The first is the process that happened while yet alive. The 
 dismorgrified must have committed an act so insidiously horrible the anatomy of their soul is literally ripped apart. The second part of 
 the process is what most term as 'hell.' It is the absolutely solitary act of stitching together their own soul, one act of redemption 
@@ -145,6 +158,7 @@ ChatGPT found 0 results. However, an obscure article [Studies in Starrett](http:
 morley-goes-to-texas) quotes a Christopher Morley as using the term 'dismorgrified intuitions.' As there seems to be no official 
 recognition of the word, I don't feel inclined to remove or change my use of it, however, I also unfortunately don't think I can now say 
 that I invented it.
+</blockquote>
 
 **Goyathlay ("One who yawns")**
 <blockquote>

@@ -68,6 +68,7 @@ So if your opponent's original attack was 100 points, you would only receive 10 
 
 <details>
   <summary>The Backstory:</summary>
+
 ##### In the Age Unremembered
 
 In an era preceding the dominion of mankind, a realm once thrived under the sovereign grace of Elves. But ere the age of Elves, yea 'een before elven tongue was heard beyond the border of the ancient lands, magic held sway. In the rise of the sun and the gathering of the clouds it could be seen. Even the lowliest of creatures bore magical fruit.

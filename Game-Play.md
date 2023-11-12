@@ -236,10 +236,12 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
 
 <br/>
 
-  ##### The Villain
-  Zedfire
+##### The Villain
 
-  <img align="left" src="https://user-images.githubusercontent.com/11747875/282282972-eab95242-1cc1-49ae-a331-9394ec02562a.png" height="200px" width="auto" />
+Zedfire
+
+<img align="left" src="https://user-images.githubusercontent.com/11747875/282282972-eab95242-1cc1-49ae-a331-9394ec02562a.png" height="200px" width="auto" />
+
 <br/>
 
 </details>

@@ -16,7 +16,7 @@
 
 * [Audio](https://github.com/trrapp12/fantasy-slayer/wiki/Audio)
 
-* service workers
+* [Service Worker](https://github.com/trrapp12/fantasy-slayer/wiki/Service-Worker)
 
 ## Gotcha's / Lessons learned
 

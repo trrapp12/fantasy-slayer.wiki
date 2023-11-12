@@ -87,6 +87,7 @@ const heroData = {
 const aragorn = new Character(heroData);
 aragorn.getDiceHTML();
 
+```
 
 Import Statements<br/>
 <br/>
@@ -108,6 +109,7 @@ import {
     renderHealthChart,
     updateHealthChart
 } from "./render-health-chart.js";
+
 ```
 
 <br/>

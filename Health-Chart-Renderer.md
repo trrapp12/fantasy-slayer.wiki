@@ -6,45 +6,45 @@ The Health Chart Renderer script dynamically generates a circular health bar bas
 
 Functions
 glowEffectCodeBlock(health, originalHealth)
-Purpose: Determines whether a glow effect should be applied based on the current health in comparison to the original health.
-Parameters:
+**Purpose:** Determines whether a glow effect should be applied based on the current health in comparison to the original health.
+**Parameters:**<br/>
 health: Current health value.
 originalHealth: The original or maximum health value.
 Returns: A string indicating the glow effect state (url(#glow) for on, an empty string for off).
 setColor(health, originalHealth)
-Purpose: Sets the color of the health bar based on the current health status.
-Parameters:
+**Purpose:** Sets the color of the health bar based on the current health status.
+**Parameters:**<br/>
 health: Current health value.
 originalHealth: The original or maximum health value.
 Returns: A hexadecimal color code as a string.
 findRadius(circumference)
-Purpose: Calculates the radius of the circle based on its circumference.
-Parameters:
+**Purpose:** Calculates the radius of the circle based on its circumference.
+**Parameters:**<br/>
 circumference: The circumference of the circle.
 Returns: The radius of the circle.
 findCircumference(containerWidth)
-Purpose: Calculates the circumference of the circle based on the container width.
-Parameters:
+**Purpose:** Calculates the circumference of the circle based on the container width.
+**Parameters:**<br/>
 containerWidth: Width of the container holding the circle.
 Returns: The circumference of the circle.
 renderHealthChart(currentHealthForBar, totalHealth)
-Purpose: Renders the initial SVG health chart.
-Parameters:
+**Purpose:** Renders the initial SVG health chart.
+**Parameters:**<br/>
 currentHealthForBar: Current health value.
 totalHealth: Total health value.
 Returns: SVG string representing the health bar.
 updateHealthChart(currentHealthForBar, totalHealth)
-Purpose: Updates the SVG health chart based on new health values.
-Parameters:
-currentHealthForBar: Current health value.
-totalHealth: Total health value.
-Behavior: Updates the SVG element's attributes to reflect the new health values.
+* **Purpose:** Updates the SVG health chart based on new health values.
+* **Parameters:**<br/>
+  * `currentHealthForBar`: Current health value.<br/>
+  * `totalHealth`: Total health value.<br/>
+* Behavior: Updates the SVG element's attributes to reflect the new health values.<br/>
 
 ---
 
 ## Usage<br/>
-Rendering the Chart: Call renderHealthChart with the current and total health values to generate the SVG health bar.<br/>
-Updating the Chart: Use updateHealthChart to modify the health bar based on changes in health values.
+1. Rendering the Chart: Call renderHealthChart with the current and total health values to generate the SVG health bar.<br/>
+2. Updating the Chart: Use updateHealthChart to modify the health bar based on changes in health values.<br/>
 <br/>
 
 ---

@@ -225,11 +225,6 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
   
 * Left to right: Conscript, Mage, Naqualk, Ignisfatuus, SoulForge
 
-
-| Character | Class | Name        | Health | Race  | Skills                                         | Weakness               | Weapon     | Image |
-| :--       | :--:  | :--:        | :--:   | :--:  | :--:                                           | :--:                   | :--:       | :--:  |
-| Conscript | Hero  |Marcus anræd | 200    | Human |hand-to-hand combat, survival, strategem, honor | hunger, non-magic race | Broad Sword |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282986-ef630165-856b-4f96-aa3f-7a291a4889f4.png" height="100px" width="auto" /> |
-
   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282986-ef630165-856b-4f96-aa3f-7a291a4889f4.png" height="200px" width="auto" />
 
   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="200px" width="auto" />
@@ -239,6 +234,13 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282948-596f9359-7d64-4e2b-8201-24fa55cb8224.png" height="200px" width="auto" />
 
   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282960-95a0ae70-3cb4-4438-8e66-a5418dc53dad.png" height="200px" width="auto" />
+
+
+| Character | Class | Name        | Health | Race  | Skills                                         | Weakness               | Weapon     | Image |
+| :--       | :--:  | :--:        | :--:   | :--:  | :--:                                           | :--:                   | :--:       | :--:  |
+| Conscript | Hero  |Marcus anræd | 200    | Human |hand-to-hand combat, survival, strategem, honor | hunger, non-magic race | Broad Sword |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282986-ef630165-856b-4f96-aa3f-7a291a4889f4.png" height="100px" width="auto" /> |
+
+
 
   <br/>
   <br/>

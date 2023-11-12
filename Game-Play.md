@@ -221,7 +221,14 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
 <details>
   <summary> Fantasy Slayer: The Characters </summary>
   
-  ##### Conscript
+  ##### The Heroes 
+  Left to right: Conscript, Mage, Naqualk, Ignisfatuus, SoulForge
+
+  <img align="left" src="https://user-images.githubusercontent.com/11747875/282282986-ef630165-856b-4f96-aa3f-7a291a4889f4.png" height="300px" width="auto" />
+
+  <img align="left" src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="300px" width="auto" />
+
+  <img align="left" src="https://user-images.githubusercontent.com/11747875/282282938-f33027e1-2fab-4a48-8e79-d48fb5266cf7.png" height="300px" width="auto" />
 
   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="300px" width="auto" />
 

@@ -61,3 +61,34 @@ So if your opponent's original attack was 100 points, you would only receive 10 
 16. In both dice attacks and spells, a win is considered when at least one hero remains with at least 1 point of health when the villain is defeated.
 17. A loss is the inverse—no more health, no more hero replacements, and the villain still has health points.
 18. A tie occurs when both the villain and all heroes reach 0 health points at the same time.
+
+---
+
+## Fantasy-Slayer...in depth
+
+#### The Backstory: 
+
+##### In the Age Unremembered
+
+In an era preceding the dominion of mankind, a realm once thrived under the sovereign grace of Elves. But ere the age of Elves, yea 'een before elven tongue was heard beyond the border of the ancient lands, magic held sway. In the rise of the sun and the gathering of the clouds it could be seen. Even the lowliest of creatures bore magical fruit.
+
+##### A Time Before Magic
+
+But magic was not always present. Before the calignious breathe of stars bore fire and light into the belly of the three earths, before skies blushed at the immensity of blackness the stars bathed in, ...yea, before even this, there was a single harmonious song whose vibration defined the existence of everything. It was at this moment, betwoxt the dawn of song and the expanse of pre-time, that everything existed in one physical point at one measurable moment, as a word on the lips of the one would begin the creation.
+
+##### The Creators Brother
+
+Many stories have been told from this point -- the moment all was spoken into creation. But not many know of the battle that occurred before it. The one that left an enigmatic shadow lingering over Creation, ancient malevolence that whispered forgotten fears -- The Creators Brothers. His name is Zedfire, taken from "Z" the last syllable in the creation, the finality, the end, and the fire of chaotic evil for which he is known.
+
+The shadow, with the maleficence it concealed, faded into the forgotten corridors of history. Yet now, its patience wears thin, and its slumbering malevolence stirs.
+
+##### A Memory Awakens
+
+Yet one being holds the fragments of memory, as ancient as the universe and as enduring as light itself. He bore witness to creation's genesis, standing sentinel at the threshold of time. One of the original four brothers. Though his mind now dances on the edges of obscurity, the shadow of that bygone memory lingers. Yet, will this remnant be sufficient?
+
+Can he, amidst the discord of wars between Elves and humans, rally a respite against an unending evil?
+
+##### A Symphony of Redemption
+
+The symphony of destiny plays on, as an eternal question beckons. Can the cacophony of strife be silenced, if only momentarily, to confront an evil that defies finite understanding? Or shall the world confront the revival of an ancient malevolence, a malevolence it labored millennia to consign to oblivion?
+

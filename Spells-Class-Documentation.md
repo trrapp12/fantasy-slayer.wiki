@@ -17,43 +17,51 @@ let spells = new Spells(character, opponent);
 
 ```
 
-Class Methods
-constructor(character, opponent)
-Initializes a new instance of the Spells class.
+### Class Methods
+**`constructor(character, opponent)`**<br/>
+Initializes a new instance of the Spells class.<br/>
 
-Parameters:<br/>
-character: The character using the spells.<br/>
-opponent: The opponent character.<br/>
-shuffleArr(arr)<br/>
+* Parameters:<br/>
+  * **character:** The character using the spells.<br/>
+  * **opponent:** The opponent character.<br/>
+<br/>
+
+`shuffleArr(arr)`<br/>
 Shuffles an array (typically of cards) and returns the shuffled array.<br/>
 
-Parameters:<br/>
-arr: An array to be shuffled.<br/>
-pickThreeCards(arr)<br/>
+* Parameters:<br/>
+  * arr: An array to be shuffled.<br/>
+<br/>
+
+`pickThreeCards(arr)`<br/>
 Picks and removes the first three elements from an array.<br/>
 
 Parameters:<br/>
-arr: An array from which the first three elements are picked and removed.<br/>
-renderCards(arr)<br/>
+ * arr: An array from which the first three elements are picked and removed.<br/>
+<br/>
+
+`renderCards(arr)`<br/>
 Converts an array of card objects into HTML elements for rendering.<br/>
 
-Parameters:
-arr: An array of card objects.
-appendCards(cards)
+Parameters:<br/>
+* arr: An array of card objects.<br/>
+<br/>
+`appendCards(cards)`
 Appends rendered cards as HTML to a parent div in the DOM.
 
 Parameters:<br/>
-cards: String of HTML representing cards.<br/>
-removeAppendedCards()<br/>
+* cards: String of HTML representing cards.<br/>
+<br/>
+`removeAppendedCards()`<br/>
 Removes the appended cards from the DOM.<br/>
 
-handleCardChoice(hero, arr, villain, render, handleSpellDeath)<br/>
+`handleCardChoice(hero, arr, villain, render, handleSpellDeath)`<br/>
 Handles the logic when a card is chosen by the player.<br/>
 
 Parameters:<br/>
-hero: The player's character.<br/>
-arr: The array of cards.<br/>
-villain: The opponent character.<br/>
+* hero: The player's character.<br/>
+* arr: The array of cards.<br/>
+* villain: The opponent character.<br/>
 render: A function to render the game state.<br/>
 handleSpellDeath: A function to handle character death due to a spell.<br/>
 setCardChoiceHandler(handler, callback)<br/>

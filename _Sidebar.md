@@ -14,7 +14,7 @@
 
 * [Utility Functions](https://github.com/trrapp12/fantasy-slayer/wiki/UTILITY-FUNCTIONS)
 
-* audio
+* [Audio](https://github.com/trrapp12/fantasy-slayer/wiki/Audio)
 
 * service workers
 

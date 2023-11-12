@@ -5,6 +5,8 @@
 The Character class in this JavaScript module is designed to represent characters in a gaming context, with features for dice-based gameplay and health management. This documentation provides an overview of the class methods and their functionalities.<br/>
 <br/>
 
+---
+
 ### Class: Character<br/>
 
 #### Constructor: Character(data, spells = null)<br/>
@@ -14,6 +16,8 @@ Initializes a new instance of the Character class.<br/>
 `data`: An object containing character properties.<br/>
 `spells`: An optional array of spells.<br/>
 <br/>
+
+---
 
 #### Methods<br/>
 <br/>
@@ -93,6 +97,8 @@ aragorn.getDiceHTML();
 
 ```
 
+---
+
 ### Import Statements<br/>
 <br/>
 
@@ -117,6 +123,8 @@ import {
 ```
 
 <br/>
+
+---
 
 ## Conclusion<br/>
 <br/>

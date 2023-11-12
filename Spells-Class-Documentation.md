@@ -46,16 +46,17 @@ Converts an array of card objects into HTML elements for rendering.<br/>
 Parameters:<br/>
 * arr: An array of card objects.<br/>
 <br/>
-
-`appendCards(cards)`
+ 
+`appendCards(cards)` <br/>
 Appends rendered cards as HTML to a parent div in the DOM.
 
 Parameters:<br/>
 * cards: String of HTML representing cards.<br/>
 <br/>
 
-`removeAppendedCards()`<br/>
+`removeAppendedCards()` <br/>
 Removes the appended cards from the DOM.<br/>
+<br/>
 
 `handleCardChoice(hero, arr, villain, render, handleSpellDeath)` <br/>
 Handles the logic when a card is chosen by the player.<br/>

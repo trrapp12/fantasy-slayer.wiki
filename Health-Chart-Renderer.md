@@ -8,19 +8,19 @@ The Health Chart Renderer script dynamically generates a circular health bar bas
 
 ## Functions
 `glowEffectCodeBlock(health, originalHealth)`<br/>
-**Purpose:** Determines whether a glow effect should be applied based on the current health in comparison to the original health.
-**Parameters:**<br/>
-health: Current health value.
-originalHealth: The original or maximum health value.
-Returns: A string indicating the glow effect state (url(#glow) for on, an empty string for off).<br/>
+* **Purpose:** Determines whether a glow effect should be applied based on the current health in comparison to the original health.
+* **Parameters:**<br/>
+ * `health`: Current health value.
+ * `originalHealth`: The original or maximum health value.
+* **Returns:** A string indicating the glow effect state (url(#glow) for on, an empty string for off).<br/>
 <br/>
 
 `setColor(health, originalHealth)`<br/>
-**Purpose:** Sets the color of the health bar based on the current health status.
-**Parameters:**<br/>
-health: Current health value.
-originalHealth: The original or maximum health value.
-Returns: A hexadecimal color code as a string.<br/>
+* **Purpose:** Sets the color of the health bar based on the current health status.
+* **Parameters:**<br/>
+* `health`: Current health value.
+* `originalHealth`: The original or maximum health value.
+* **Returns:** A hexadecimal color code as a string.<br/>
 <br/>
 
 `findRadius(circumference)`<br/>

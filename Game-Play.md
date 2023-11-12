@@ -242,7 +242,7 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
 | Mage | Hero  | Hatchala the ancient one | 300    | 🎲 🎲 🎲 🎲  |  🎲  |unknown | cooking, magic, strategem | remembrance | Magic |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="100px" width="auto" /> |
 | Naqualk | Hero  | Goyathlay of the seering plains | 275    | 🎲 🎲 🎲  | 🎲  |Desert Elf | stealth, infiltration, elemental, honor, femininity | intransigence,rigid-fidelity | Staff |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282938-f33027e1-2fab-4a48-8e79-d48fb5266cf7.png" height="100px" width="auto" /> |
 | Ignisfatuus | Hero  | Sidney son of Slugabed | 75    | 🎲 🎲 🎲 🎲 🎲 🎲 🎲  | 🎲  |"Fire-Fool" Elf | foolery, levitation, elemental | rules, strength, secrets, greed | boughs and sparrows |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282948-596f9359-7d64-4e2b-8201-24fa55cb8224.png" height="100px" width="auto" /> |
-| SoulForge | Hero  |Marcus anræd | 200    | 🎲 🎲 🎲  | 🎲  |Human |hand-to-hand combat, survival, strategem, honor | hunger, non-magic race | Broad Sword |   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282960-95a0ae70-3cb4-4438-8e66-a5418dc53dad.png" height="100px" width="auto" /> |
+| SoulForge | Hero  | Isolwyn Stormbrand | 325    | 🎲 🎲 🎲  | 🎲  | Dismorgrified Soul | interworld perception, chaos, foolery, magic | hunger, non-magic race | The Styx Battle Axe|   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282960-95a0ae70-3cb4-4438-8e66-a5418dc53dad.png" height="100px" width="auto" /> |
 
 
 

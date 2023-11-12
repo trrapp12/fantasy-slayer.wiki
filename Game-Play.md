@@ -223,13 +223,13 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
   
   ##### Conscript
 
-  <img src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="100px" width="auto" />
+  <p> <img src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="300px" width="auto" /> </p>
 
-  ![Conscript](https://user-images.githubusercontent.com/11747875/282282986-ef630165-856b-4f96-aa3f-7a291a4889f4.png)
 
   ##### Mage 
 
-  ![Mage](https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png)
+  <p> <img src="https://user-images.githubusercontent.com/11747875/282282928-79e67278-ca41-4386-9ebe-3bc75fa73df9.png" height="300px" width="auto" /> </p>
+
 
 </details>
 

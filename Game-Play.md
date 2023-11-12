@@ -228,7 +228,7 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
 | Characters                                                                    |
 |-------------------------------------------------------------------------------|
 | Character | Class | Name | Health | Race | Skills | Weakness | Weapon | Image |
-|-------------------------------------------------------------------------------|
+|-----------|-------|------|--------|------|--------|----------|--------|-------|
 
   <img align="left" src="https://user-images.githubusercontent.com/11747875/282282986-ef630165-856b-4f96-aa3f-7a291a4889f4.png" height="200px" width="auto" />
 

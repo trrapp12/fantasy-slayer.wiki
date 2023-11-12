@@ -8,9 +8,9 @@ This documentation provides an overview and usage guide for a JavaScript module 
 
 The module exports the following audio clips and functions:
 
-`spellAudio`: An audio clip for spell effects.
-`backGroundAudio`: An audio clip for background music.
-`outTroAudio`: An audio clip for outro or end sequences.
+`spellAudio`: An audio clip for spell effects.<br/>
+`backGroundAudio`: An audio clip for background music.<br/>
+`outTroAudio`: An audio clip for outro or end sequences.<br/>
 
 ---
 

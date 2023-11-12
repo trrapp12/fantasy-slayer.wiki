@@ -167,6 +167,55 @@ that I invented it.
 You can learn more about his amazing story, entitled with one of his name's you may be more familiar with 'Geronimo: His Own Story.'
 _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[Britannica](https://www.britannica.com/)_
 </blockquote>
+
+- **ofslægenne (v.)**
+  > strong verb, class VI; past participle of <ofslean, ofslōh, ofslōgon, ofslægen> slay, destroy -- slain #
+  
+  An example illustrated by [The University of Texas at Austin: Linguistics Research Center](https://lrc.la.utexas.edu/eieol/engol/30) can be found in an Anglo-Saxon Chronicle entry from 755, where King Cynewulf of Wessex battles with Prince Cyneheard
+  
+  > _ond hīe alle on þone cyning wǣrun feohtende oþ þæt hīe hine ofslægenne hæfdon._
+  
+  > ond -- conjunction; <and> and -- **then**  
+    hīe -- 3rd person pronoun; nominative plural of <hē, hēo, hit> he, she, it -- **they**  
+    alle -- adjective; nominative plural of <eall> all -- **all**  
+    on -- preposition; <on> on(to), upon -- **against**  
+    þone -- definite article; accusative singular masculine of <se, sēo, ðæt> the -- **the**  
+    cyning -- strong noun, masculine; accusative singular of <cyning> king -- **king**  
+    wǣrun -- anomalous verb; 3rd person plural preterite indicative of <wesan> be, happen -- **were** # continued, kept on...  
+    feohtende -- strong verb, class III; present participle of <feohtan, feaht, fuhton,fohten> fight -- **fighting**  
+    oþ þæt -- adverbial conjunction; <oð þæt> until -- **until**  
+    hīe -- 3rd person pronoun; nominative plural of <hē, hēo, hit> he, she, it -- **they**  
+    hine -- 3rd person pronoun; accusative singular masculine of <hē, hēo, hit> he, she, it -- **him**  
+    ofslægenne -- strong verb, class VI; past participle of <ofslean, ofslōh, ofslōgon, ofslægen> slay, destroy -- **slain** #  
+    ofslōh or ofslōg  
+    hæfdon -- weak verb, class III; 3rd person plural preterite indicative of<habban, hæfde, hæfd> have, possess -- **had**  
+
+  See [Old English Online: Lesson 3, Jonathan Slocum](https://lrc.la.utexas.edu/eieol/engol/30), on [Linguistics Research Center: College of Liberal Arts](https://liberalarts.utexas.edu/lrc/)
+
+- **Hatchala (התחלה) (verbal noun)**
+  > התחלה  
+    Hebrew  
+    Etymology  
+    Root  
+    ת־ח־ל‎ (t-ḥ-l)  
+    Verbal noun of הִתְחִיל‎ (“to begin”).  
+    Noun  
+    הַתְחָלָה • (hatkhalá) f (plural indefinite הַתְחָלוֹת‎, singular construct הַתְחָלַת־‎) [pattern: הַקְטָלָה]  
+    Start, beginning.
+
+  See [התחלה](https://en.wiktionary.org/wiki/%D7%94%D7%AA%D7%97%D7%9C%D7%94), on [Wiktionary](https://en.wiktionary.org/wiki/Wiktionary:Main_Page)
+
+- **anræd (adj)**
+  > resolute
+  
+  See [Old English Core Vocabulary](https://www.st-andrews.ac.uk/~cr30/vocabulary/).
+
+- **The Spinner, the Giver, The Inflexible**
+  A reference to the Greek Fates, the women spinners who decided the fate of men and Gods alike.
+
+- **The Furies, The Fates, The Death Dainones, Thanatos**
+  All were Greek Gods of the underworld.
+
 </details>
 
 

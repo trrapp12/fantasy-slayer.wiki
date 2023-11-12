@@ -7,7 +7,7 @@ The Health Chart Renderer script dynamically generates a circular health bar bas
 ---
 
 ## Functions
-`glowEffectCodeBlock(health, originalHealth)`
+`glowEffectCodeBlock(health, originalHealth)`<br/>
 **Purpose:** Determines whether a glow effect should be applied based on the current health in comparison to the original health.
 **Parameters:**<br/>
 health: Current health value.
@@ -15,7 +15,7 @@ originalHealth: The original or maximum health value.
 Returns: A string indicating the glow effect state (url(#glow) for on, an empty string for off).<br/>
 <br/>
 
-`setColor(health, originalHealth)`
+`setColor(health, originalHealth)`<br/>
 **Purpose:** Sets the color of the health bar based on the current health status.
 **Parameters:**<br/>
 health: Current health value.
@@ -23,14 +23,14 @@ originalHealth: The original or maximum health value.
 Returns: A hexadecimal color code as a string.<br/>
 <br/>
 
-`findRadius(circumference)`
+`findRadius(circumference)`<br/>
 **Purpose:** Calculates the radius of the circle based on its circumference.
 **Parameters:**<br/>
 circumference: The circumference of the circle.
 Returns: The radius of the circle.<br/>
 <br/>
 
-`findCircumference(containerWidth)`
+`findCircumference(containerWidth)`<br/>
 **Purpose:** Calculates the circumference of the circle based on the container width.<br/>
 * **Parameters:**<br/>
   * containerWidth: Width of the container holding the circle.<br/>
@@ -45,7 +45,7 @@ Returns: The radius of the circle.<br/>
 * Returns: SVG string representing the health bar.<br/>
 <br/>
 
-`updateHealthChart(currentHealthForBar, totalHealth)`
+`updateHealthChart(currentHealthForBar, totalHealth)`<br/>
 * **Purpose:** Updates the SVG health chart based on new health values.<br/>
 * **Parameters:**<br/>
   * `currentHealthForBar` : Current health value.<br/>

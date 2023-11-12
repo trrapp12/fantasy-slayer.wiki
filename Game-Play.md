@@ -147,11 +147,12 @@ recognition of the word, I don't feel inclined to remove or change my use of it,
 that I invented it.
 
 **Goyathlay ("One who yawns")**
-
-&nbsp;&nbsp;&nbsp;&nbsp;(born June 1829, No-Doyohn Canyon, Mex.—died Feb. 17, 1909, Fort Sill, Okla., U.S.), Bedonkohe Apache leader of the &nbsp;&nbsp;&nbsp;&nbsp;Chiricahua Apache, who led his people’s defense of their homeland against the military might of the United States. . &nbsp;&nbsp;&nbsp;&nbsp;. .[At one time] no fewer than 5,000 white soldiers and 500 Indian auxiliaries were employed at various times in the &nbsp;&nbsp;&nbsp;&nbsp;apprehension of [Goyathlay's] small band. Five months and 1,645 miles later, Geronimo was tracked to his camp in the Sonora mountains.
+<blockquote>
+(born June 1829, No-Doyohn Canyon, Mex.—died Feb. 17, 1909, Fort Sill, Okla., U.S.), Bedonkohe Apache leader of the Chiricahua Apache, who led his people’s defense of their homeland against the military might of the United States. . . .[At one time] no fewer than 5,000 white soldiers and 500 Indian auxiliaries were employed at various times in the apprehension of [Goyathlay's] small band. Five months and 1,645 miles later, Geronimo was tracked to his camp in the Sonora mountains.
 
 You can learn more about his amazing story, entitled with one of his name's you may be more familiar with 'Geronimo: His Own Story.'
 _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[Britannica](https://www.britannica.com/)_
+</blockquote>
 </details>
 
 

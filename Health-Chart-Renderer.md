@@ -39,10 +39,15 @@ Parameters:
 currentHealthForBar: Current health value.
 totalHealth: Total health value.
 Behavior: Updates the SVG element's attributes to reflect the new health values.
-Usage
-Rendering the Chart: Call renderHealthChart with the current and total health values to generate the SVG health bar.
+
+---
+
+## Usage<br/>
+Rendering the Chart: Call renderHealthChart with the current and total health values to generate the SVG health bar.<br/>
 Updating the Chart: Use updateHealthChart to modify the health bar based on changes in health values.
 <br/>
+
+---
 
 ## Notes
 

@@ -7,7 +7,7 @@ The Character class in this JavaScript module is designed to represent character
 
 ---
 
-### Class: Character<br/>
+## Class: Character<br/>
 
 #### Constructor: Character(data, spells = null)<br/>
 Initializes a new instance of the Character class.<br/>
@@ -19,7 +19,7 @@ Initializes a new instance of the Character class.<br/>
 
 ---
 
-#### Methods<br/>
+## Methods<br/>
 <br/>
 
 `getIndexesOfDiceScoreMatches(arr)`<br/>
@@ -99,7 +99,7 @@ aragorn.getDiceHTML();
 
 ---
 
-### Import Statements<br/>
+## Import Statements<br/>
 <br/>
 
 This class relies on various utility functions and components imported from other modules:<br/>

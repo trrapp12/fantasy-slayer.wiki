@@ -168,7 +168,7 @@ You can learn more about his amazing story, entitled with one of his name's you 
 _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[Britannica](https://www.britannica.com/)_
 </blockquote>
 
-- **ofslægenne (v.)**
+**ofslægenne (v.)**
   > strong verb, class VI; past participle of <ofslean, ofslōh, ofslōgon, ofslægen> slay, destroy -- slain #
   
   An example illustrated by _[The University of Texas at Austin: Linguistics Research Center](https://lrc.la.utexas.edu/eieol/engol/30)_ can be found in an Anglo-Saxon Chronicle entry from 755, where King Cynewulf of Wessex battles with Prince Cyneheard
@@ -192,7 +192,7 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
 
   See _[Old English Online: Lesson 3, Jonathan Slocum](https://lrc.la.utexas.edu/eieol/engol/30)_, on _[Linguistics Research Center: College of Liberal Arts](https://liberalarts.utexas.edu/lrc/)_
 
-- **Hatchala (התחלה) (verbal noun)**
+**Hatchala (התחלה) (verbal noun)**
   > התחלה  
     Hebrew  
     Etymology  
@@ -205,15 +205,15 @@ _[Geronimo Apache leader](https://www.britannica.com/biography/Geronimo)_, on _[
 
   See [התחלה](https://en.wiktionary.org/wiki/%D7%94%D7%AA%D7%97%D7%9C%D7%94), on [Wiktionary](https://en.wiktionary.org/wiki/Wiktionary:Main_Page)
 
-- **anræd (adj)**
+**anræd (adj)**
   > resolute
   
   See [Old English Core Vocabulary](https://www.st-andrews.ac.uk/~cr30/vocabulary/).
 
-- **The Spinner, the Giver, The Inflexible** <br/>
+**The Spinner, the Giver, The Inflexible** <br/>
   A reference to the Greek Fates, the women spinners who decided the fate of men and Gods alike.
 
-- **The Furies, The Fates, The Death Dainones, Thanatos** <br/>
+**The Furies, The Fates, The Death Dainones, Thanatos** <br/>
   All were Greek Gods of the underworld.
 
 </details>

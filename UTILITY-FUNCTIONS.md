@@ -77,8 +77,8 @@ let hasDups = hasDuplicates([1, 2, 3, 2]); // Returns true
 Calculates an enhanced score based on given criteria.
 
 * **Parameters:** <br/>
- * `obj` (Object): An object representing frequency of numbers.<br/>
- * `arr` (Array): An array of numbers.<br/>
+  * `obj` (Object): An object representing frequency of numbers.<br/>
+  * `arr` (Array): An array of numbers.<br/>
 * **Returns:** A number (Number) representing the calculated score.<br/>
 * **Example Usage:**<br/>
 

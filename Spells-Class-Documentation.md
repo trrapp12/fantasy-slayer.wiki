@@ -5,14 +5,18 @@ This documentation outlines the **`Spells`** class found in a JavaScript applica
 #### Overview<br/>
 The Spells class is primarily focused on managing spell cards used by characters in the game. It includes methods for shuffling and picking cards, rendering them on the UI, handling spell effects during gameplay, and managing audio for spell-related actions.<br/>
 
-Usage<br/>
-To use the Spells class, import it along with necessary audio functions from audio.js. Then, create an instance of the Spells class by passing in character and opponent objects.<br/>
+#### Usage<br/>
+To use the Spells class, import it along with necessary audio functions from **`audio.js`**. Then, create an instance of the Spells class by passing in character and opponent objects.<br/>
 
+```
 javascript
-Copy code
+
 import Spells from './path_to_Spells.js';
 // Create a new instance
 let spells = new Spells(character, opponent);
+
+```
+
 Class Methods
 constructor(character, opponent)
 Initializes a new instance of the Spells class.

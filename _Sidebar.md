@@ -10,7 +10,7 @@
 
 * [Spells Class Documentation](https://github.com/trrapp12/fantasy-slayer/wiki/Spells-Class-Documentation)
 
-* health charts
+* [Health Renderer](https://github.com/trrapp12/fantasy-slayer/wiki/Health-Chart-Renderer)
 
 * utility functions
 

@@ -8,9 +8,9 @@ This documentation provides an overview and usage guide for a JavaScript module 
 
 The module exports the following audio clips and functions:
 
-spellAudio: An audio clip for spell effects.
-backGroundAudio: An audio clip for background music.
-outTroAudio: An audio clip for outro or end sequences.
+`spellAudio`: An audio clip for spell effects.
+`backGroundAudio`: An audio clip for background music.
+`outTroAudio`: An audio clip for outro or end sequences.
 
 ---
 
@@ -19,41 +19,41 @@ outTroAudio: An audio clip for outro or end sequences.
 1. `isPlaying(audio)`
 Checks if the specified audio node is currently playing.
 
-Input: The audio node to check.
-Output: Boolean (true if playing, false otherwise).
-Side Effects: None. Used for logic checks only.
+* **Input:** The audio node to check.
+* **Output:** Boolean (true if playing, false otherwise).
+* **Side Effects:** None. Used for logic checks only.
 
 2. `playAudio(audioNodeToPlay, currentAudioNode)`
 Plays a specified audio node and manages the switching off of another audio node if it's currently playing.
 
-Input:
-audioNodeToPlay: The audio node you want to play.
-currentAudioNode: The current audio node that might need to be switched off.
-Output: None.
-Side Effects: Manages the playing states of two audio nodes.
+* **Input:**
+  * `audioNodeToPlay`: The audio node you want to play.
+  * `currentAudioNode`: The current audio node that might need to be switched off.
+* **Output:** None.
+* **Side Effects:** Manages the playing states of two audio nodes.
 
 3. `playGameMusic()`
 Sets up background music to play at specified intervals, toggling between backGroundAudio and spellAudio.
 
-Input: None. Uses playAudio as a callback.
-Output: None.
-Side Effects: Toggles music on and off at intervals.
+* **Input:** None. Uses playAudio as a callback.
+* **Output:** None.
+* **Side Effects:** Toggles music on and off at intervals.
 
 4. `stopAllAudio()`
 Pauses and resets all audio nodes found in the document.
 
-Input: None.
-Output: None.
-Side Effects: Silences all audio events. <br/>
+* **Input:** None.
+* **Output:** None.
+* **Side Effects:** Silences all audio events. <br/>
 
 5. `setAudioVolume(audio, volume)`
 Dynamically adjusts the volume of the specified audio node.
 
-Input:
-audio: The audio node to adjust.
-volume: A numeric value between 0 and 1 representing the desired volume level.
-Output: None.
-Side Effects: Adjusts the volume of the specified audio node.
+* **Input:**
+  * `audio`: The audio node to adjust.
+  * `volume`: A numeric value between 0 and 1 representing the desired volume level.
+* **Output:** None.
+* **Side Effects:** Adjusts the volume of the specified audio node.
 Usage Example
 
 ```

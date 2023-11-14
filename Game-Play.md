@@ -1,6 +1,6 @@
 # The Game
 
---
+---
 
 ## Screen Layout
 

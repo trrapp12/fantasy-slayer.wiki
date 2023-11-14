@@ -4,7 +4,7 @@
 
 ## Screen Layout
 
-![Screen Layout](https://user-images.githubusercontent.com/11747875/282664449-30e3302c-7330-41b2-a6cb-de9443b34cf1.png)
+![Screen Layout](https://user-images.githubusercontent.com/11747875/282665427-b69bc4bf-f26b-47c0-9985-84135bf70a15.png)
 
 ---
 

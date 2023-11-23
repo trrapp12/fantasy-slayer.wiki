@@ -15,3 +15,7 @@
 
 ## THAT BEING SAID...WHERE IT STARTED:
 
+![previous lighthouse score](https://user-images.githubusercontent.com/11747875/285100510-b0caed22-4fc8-4231-8c76-cc9f767fb9ce.png)
+
+## WHERE IT IS CURRENTLY:
+

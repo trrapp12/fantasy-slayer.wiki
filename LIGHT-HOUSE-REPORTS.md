@@ -13,48 +13,41 @@
 > 
 > Delores Umbridge, _Harry Potter and the Order of the Phoenix_
 
+<br/>
+
+---
+
 ## THAT BEING SAID...WHERE IT STARTED:
 
 ![previous lighthouse score](https://user-images.githubusercontent.com/11747875/285100510-b0caed22-4fc8-4231-8c76-cc9f767fb9ce.png)
+
+<br/>
+
+---
 
 ## WHERE IT IS CURRENTLY:
 
 ![where it is now](https://user-images.githubusercontent.com/11747875/285100555-2d48e547-85c8-408f-8480-d3110b1bd73e.png)
 
+<br/>
+
+---
+
 ## BEFORE: IN-DEPTH REPORT
 
 <details>
-  <summary>Click me</summary>
+  <summary>VIEW HERE</summary>
   
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
+  ### PREVIOUS LIGHTHOUSE REPORT
 
-  ### Some Javascript
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
 </details>
 
 ## AFTER: IN-DEPTH REPORT
 
 <details>
-  <summary>Click me</summary>
+  <summary>VIEW HERE</summary>
   
-  ### Heading
-  1. Foo
-  2. Bar
-     * Baz
-     * Qux
+  ### CURRENT LIGHTHOUSE REPORT
 
-  ### Some Javascript
-  ```js
-  function logSomething(something) {
-    console.log('Something', something);
-  }
-  ```
+
 </details>

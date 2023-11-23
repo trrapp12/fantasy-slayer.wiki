@@ -20,3 +20,41 @@
 ## WHERE IT IS CURRENTLY:
 
 ![where it is now](https://user-images.githubusercontent.com/11747875/285100555-2d48e547-85c8-408f-8480-d3110b1bd73e.png)
+
+## BEFORE: IN-DEPTH REPORT
+
+<details>
+  <summary>Click me</summary>
+  
+  ### Heading
+  1. Foo
+  2. Bar
+     * Baz
+     * Qux
+
+  ### Some Javascript
+  ```js
+  function logSomething(something) {
+    console.log('Something', something);
+  }
+  ```
+</details>
+
+## AFTER: IN-DEPTH REPORT
+
+<details>
+  <summary>Click me</summary>
+  
+  ### Heading
+  1. Foo
+  2. Bar
+     * Baz
+     * Qux
+
+  ### Some Javascript
+  ```js
+  function logSomething(something) {
+    console.log('Something', something);
+  }
+  ```
+</details>
